@@ -1,0 +1,50 @@
+{
+  "Redoubt v0.3.21": {
+    "archive": "Redoubt-v0.3.21.sdz",
+    "sha256": "4a8be312256f1b1bfbd1abf56af5b16fcbfa91d37539bbb68ae4cf3fb211751f",
+    "members": {
+      "effects/fruit_redoubt_exhaust.lua": "3e76404d49e840c4339eafcbf1c0d2d7f90184158c25178fa03234022e85d9ff",
+      "gamedata/unitdefs_mod.lua": "dc59f1ad922906f204e5cc80cc9f909c81f463af5d0a8ba362ef519403d2d600",
+      "luarules/configs/modcommands/fruit_redoubt_afterburner.lua": "a6e75828e6590890055db828bcec404f5f559aee6cd5fffb406e0465e7540c82",
+      "luarules/configs/modcommands/fruit_redoubt_grounding.lua": "703c042b997010d5b48101004001a21c034f6e3fb5c4f8767553099a750abdb9",
+      "luarules/configs/modcommands/fruit_redoubt_overdrive.lua": "0b7c2d42b70302a4e8be389adebe1134bcd221ca9c07f5abb7c85c275998073e",
+      "luarules/configs/modcommands/fruit_redoubt_rocket.lua": "11580cdc0e486e8ddbb2f2391b30b0e655cd92fc1bfc9cf1974b58778d3f175d",
+      "luarules/gadgets/unit_fruit_redoubt.lua": "0bdd5bffc510802b501092cd53b7e00f3933611c0222e027cfc4a7e427f12d2e",
+      "luaui/images/commands/fruit/afterburner.png": "9c830023719c110dc593452734e1d413b01fc5ec4a1f215a74d926e974fd90a2",
+      "luaui/images/commands/fruit/grounding.png": "1b0ce500a0a20cc7cc1551554c9e8d813742f46023758e9059da496704a293a8",
+      "luaui/images/commands/fruit/overdrive.png": "c15fda48be79121c589cef513ee9e36252cf0142f3948ec7a39ab8aca143adcf",
+      "luaui/images/commands/fruit/rocket.png": "2800cd56270dafdf0e625430485dc726e768982ddb9035848353eafadc1d93bb",
+      "luaui/widgets/gui_fruit_redoubt.lua": "f5267362d0ef105abbdd656890c9fd28bbe30660dce591c1ee50679f9bddeea8",
+      "luaui/widgets/gui_fruit_redoubt_feedback.lua": "0ce82ce0256ef3151707b1f82ea95e26915b60721a54ba615eee612d0ecb9b3c",
+      "modinfo.lua": "709f04336d842a20bcd382020fa87aa0daaa48b74ba0dd3fd8e45483374cfc1b",
+      "objects3d/fruit_redoubt.s3o": "b7875fbcf5af15a333b3f44ec8118ebabef9daab4539e9897f3af8acd64a09e0",
+      "scripts/fruit_redoubt.lua": "ed20e972dadf2d1373f432166b664ffcf6a73c1251ff730d0e338c23f521b7fc",
+      "unitpics/fruit_redoubt.png": "9089e4d13193cb285a5d5f82e0bce97f69eebd91608899126a479819f0d1b03a",
+      "unitpics_9_11/fruit_redoubt.png": "06fe875b5803fdae6972251d08fc3fc2b79dd392ec7cf3c1b0874cea45e92551",
+      "unittextures/fruit_redoubt_armor_v0320.dds": "570f82a4e48fd383aaa3119f6c757688424323dc05b935617d2b35973edb45f2",
+      "unittextures/fruit_redoubt_matte.png": "1a2210c8da7be2db0aad03934a30504b6979d386ecc99edf118bbe9e555a0a78"
+    }
+  },
+  "Cyclops Mk II v0.1.1": {
+    "archive": "fruit_cyclops_mkii_v011_mod-files.zip",
+    "sha256": "76151a0632cdb8d6a415a6368e9815777cb2d9860804205770734d646896b5fe",
+    "members": {
+      "gamedata/unitdefs_mod.lua": "a156f8b9b0265bf82eaa7c929499fdf4edef59a450700278e63da4469eb097e0",
+      "luarules/configs/modcommands/fruit_cyclops_mkii_overdrive.lua": "f832f83c43e2ff405abb5c8c03e97a10a7bf31dbd83c9c4dae738c432469d873",
+      "luarules/gadgets/unit_fruit_cyclops_mkii.lua": "01c19e52c5635e784e9ff3f19fba2e5ebb8b82f67e373236279491e0ed2ab729",
+      "luaui/images/commands/fruit/mkii_overdrive.png": "c15fda48be79121c589cef513ee9e36252cf0142f3948ec7a39ab8aca143adcf",
+      "luaui/widgets/gui_fruit_cyclops_mkii.lua": "9db8c3a90afe44c4e8af2d570466a6f5856ed061db71cc3af15ed342965f9d36",
+      "modinfo.lua": "c12e03200f7df2c75721f2c79d679bbc49825457258271b01e67fb21674378fe",
+      "scripts/fruit_cyclops_mkii.lua": "d5810fdb4bdb9a9271867016fde57b8ed9c40e3704a9f8e86f43d10b6049cfa8"
+    }
+  },
+  "Sabre v0.1.0": {
+    "archive": "Sabre-v0.1.0.sdz",
+    "sha256": "c14a7b6831f8c34b8eff72ec258a908aa75584ba7eac5b2838eaac51dce6298e",
+    "members": {
+      "gamedata/unitdefs_mod.lua": "f241370556eee0dbab217d220e41bef07d9477a6ec3a0fbfbfd438359af21ad6",
+      "modinfo.lua": "69a07b7c433c2944ae41c4cfd57fdb3a23a3c076abbbebde5ed16bdf8f373c9f",
+      "scripts/fruit_sabre.lua": "4164af9c2bc06e3acaeb7067a2496c03f703488a7ceb388a2fe99a74ac57886f"
+    }
+  }
+}

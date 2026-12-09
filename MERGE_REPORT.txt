@@ -1,0 +1,5 @@
+27 runtime files; 22 original non-metadata files byte-identical.
+Modified UI files: luaui/widgets/gui_fruit_redoubt.lua, luaui/widgets/gui_fruit_cyclops_mkii.lua.
+Added shared widget: luaui/widgets/gui_fruit_advanced_overdrive.lua.
+Merged 3 unitdefs hooks and replaced modinfo.
+No model, weapon script, ability gadget, texture or effect changes.

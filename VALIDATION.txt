@@ -1,0 +1,13 @@
+PASS Lua 5.4 syntax for all runtime scripts
+PASS combined definitions deeply equal independently loaded originals; stock donors unchanged; both factory entries and strider entry correct
+PASS five distinct command IDs and actions
+PASS shared Alt+B: individual types, mixed ready priority, cooldown, missing menu entry, unrelated unit, spectator and modifiers
+27 runtime files; 22 original non-metadata files byte-identical.
+Modified UI files: luaui/widgets/gui_fruit_redoubt.lua, luaui/widgets/gui_fruit_cyclops_mkii.lua.
+Added shared widget: luaui/widgets/gui_fruit_advanced_overdrive.lua.
+Merged 3 unitdefs hooks and replaced modinfo.
+No model, weapon script, ability gadget, texture or effect changes.
+
+Live combined Recoil, exact installed donor version, and multiplayer not verified.
+
+Publication packaging: exact runtime/source contents compared, both ZIP integrity checks passed. Maintainer reports successful combined-mod load; no additional live test performed here.
