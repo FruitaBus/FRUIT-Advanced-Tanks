@@ -1,18 +1,9 @@
-# F.R.U.I.T Industries - Advanced Tanks Mod
+# F.R.U.I.T. Industries - Advanced Tanks Mod v0.2.0
 
-An unofficial additive tank expansion for Zero-K. The first experimental bundled release (v.0.1.0) includes Sabre v0.1.0, Cyclops Mk II v0.1.1 and Redoubt v0.3.21.
+Experimental public prerelease for Zero-K v1.14.10.3. Install the SDZ into the games folder and select this mod. Do not activate both packages together.
 
-| Unit | Metal | HP | Factory |
-|---|---:|---:|---|
-| Sabre | 245 | 1,025 | Tank Foundry |
-| Cyclops Mk II | 3,300 | 16,500 | Tank Foundry |
-| Redoubt | 12,000 | 26,000 | Strider Hub |
+Ragnarok: custom launcher and missile models, expanded ground effects, three-hit interception logic, 12,000 HP, 20,000 metal construction, 9,000 metal and energy per missile, 300-second stockpile (30/s), 35,000 maximum in-game damage, 1,800-elmo radius. Native Antinukes restored, no free ammo/debug overrides.
 
-## Install
-Download the SDZ from [Releases](https://github.com/FruitaBus/FRUIT-Advanced-Tanks/releases), put it in your Zero-K games folder, and select the Advanced Tanks Mod. Requires Zero-K v1.14.10.3. The same archive is intended for Windows and macOS. Do not combine with separate unit mutators. See START_HERE.txt.
+Includes Sabre v0.1.2, Cyclops Mk II v0.1.1 and Redoubt v0.3.21. Existing tank runtime files and definitions are unchanged from v0.1.2.
 
-## Build and test
-`python3 build.py` builds the SDZ from `mod/`. `lua tests/combined.lua` runs the Lua integration mocks. See VALIDATION.txt and RELEASE_NOTES.md for limits. Maintainer reports successful loading on macOS; full combat and multiplayer testing pending.
-
-## Attribution
-Unofficial community project; not affiliated with the Zero-K developers. See component-notes, RELEASE_NOTES.md and ATTRIBUTION.md. Original donor assets and code come from Zero-K and Recoil. No blanket license is asserted over inherited artwork; verify rights before publishing the draft.
+Known limitations: production stockpile and vanilla interceptor re-engagement have not been independently live-tested here; mock tests pass. Weapon tooltip may show zero damage because the payload is applied by Lua. Original wreck model and camera shake retained. No claim of multiplayer validation.

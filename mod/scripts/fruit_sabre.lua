@@ -1,4 +1,4 @@
--- Stock Blitz (corseal.S3O) chassis, with the two existing barrels repurposed.
+-- Sabre-specific S3O: original Blitz chassis, custom mantlet and two purpose-built weapons.
 -- Piece offsets verified against upstream model blob ac3ace5bdadac67e6bdc474051101d6062b2d2c8.
 include 'constants.lua'
 include 'trackControl.lua'
@@ -17,17 +17,7 @@ local function Restore()
  Turn(sleeve,x_axis,0,GUN_SPEED/2)
 end
 function script.Create()
- -- S3O original barrel origins relative to sleeve: (-2.1,0,5.45) and (2.1,0,5.45).
- -- UnitScript.Move destinations are offsets from those original positions.
- local scale=(Spring.UnitScript and Spring.UnitScript.Scale) or Scale
- if scale then
-  Move(barrel1,x_axis,2.1); Move(barrel1,y_axis,0.95)
-  Move(barrel2,x_axis,-2.1); Move(barrel2,y_axis,-0.85)
-  scale(barrel1,1.40); scale(barrel2,0.55)
- else
-  -- Older engines: preserve nonintersecting stock side-by-side barrels.
-  Spring.Echo('[Sabre] Piece scaling unavailable; using original Blitz barrel geometry.')
- end
+ -- Fixed geometry and muzzle positions are authored in fruit_sabre_v012.s3o.
  Show(tracks[1]); for i=2,4 do Hide(tracks[i]) end
  InitiailizeTrackControl({wheels={
   large={piece('wheels2','wheels3','wheels4','wheels5','wheels6')},

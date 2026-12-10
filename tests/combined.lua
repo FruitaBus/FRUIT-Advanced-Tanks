@@ -4,7 +4,7 @@ end
 local function stock()
  local c=donor('Cannon');c.weapons[2]={def='slow'};c.weapondefs.slow={weapontype='BeamLaser'};c.weapondefs.w.damage.default=1000.1;c.weapondefs.w.reloadtime=3.5;c.weapondefs.w.range=450;c.health=12000;c.metalcost=2200;c.objectname='corgol_512.s3o';c.footprintx=4;c.footprintz=4;c.movementclass='TANK4';c.customparams={}
  local b=donor('LightningCannon');b.objectname='corseal.s3o';b.health=1300;b.metalcost=300;b.customparams={};b.footprintx=3;b.footprintz=3
- return {tankheavyassault=c,tankheavyraid=b,tankassault=donor('Cannon'),tankheavyarty=donor('Cannon'),tankcon=donor('LaserCannon'),striderarty=donor('MissileLauncher'),factorytank={buildoptions={'tankcon','tankraid','tankheavyraid','tankassault','tankheavyassault','tankarty'}},striderhub={buildoptions={'striderarty'}}}
+ return {staticnuke={name='Trinity',metalcost=8000,health=5000,customparams={stockpiletime=180,stockpilecost=3240,is_nuke=true},script='staticnuke.lua',weapondefs={crblmssl={model='staticnuke_projectile.s3o',damage={default=11501},areaofeffect=1920,targetable=1}},featuredefs={dead={footprintx=6,footprintz=8}}},staticantinuke={script='staticantinuke.lua',weapondefs={amd_rocket={interceptor=1,interceptsolo=true,stockpile=false}},customparams={nuke_coverage=2500}},constructor={buildoptions={}},tankheavyassault=c,tankheavyraid=b,tankassault=donor('Cannon'),tankheavyarty=donor('Cannon'),tankcon=donor('LaserCannon'),striderarty=donor('MissileLauncher'),factorytank={buildoptions={'tankcon','tankraid','tankheavyraid','tankassault','tankheavyassault','tankarty'}},striderhub={buildoptions={'striderarty'}}}
 end
 local function equal(a,b)
  if type(a)~=type(b) then return false end
@@ -13,14 +13,14 @@ local function equal(a,b)
  for k,v in pairs(b) do if not equal(v,a[k]) then return false end end
  return true
 end
-local names={'fruit_redoubt','fruit_cyclops_mkii','fruit_sabre'}
-local expected={}
-for i,n in ipairs(names) do UnitDefs=stock();dofile('tests/donor'..i..'.lua');expected[n]=UnitDefs[n] end
+
+VFS={Include=function()return {'a','staticnuke','b'}end}
+UnitDefs=stock();dofile('tests/tanks_v012.lua');local prev=UnitDefs
+UnitDefs=stock();dofile('tests/ragnarok_v020.lua');local solo=UnitDefs
 UnitDefs=stock();dofile('mod/gamedata/unitdefs_mod.lua')
-for _,n in ipairs(names) do assert(equal(expected[n],UnitDefs[n]),n..' changed') end
-local original=stock();for n,u in pairs(original) do if n~='factorytank' and n~='striderhub' then assert(equal(u,UnitDefs[n]),n..' stock modified') end end
-assert(equal(UnitDefs.factorytank.buildoptions,{'tankcon','tankraid','fruit_sabre','tankheavyraid','tankassault','tankheavyassault','fruit_cyclops_mkii','tankarty'}));assert(equal(UnitDefs.striderhub.buildoptions,{'striderarty','fruit_redoubt'}))
-print('PASS combined definitions deeply equal independently loaded originals; stock donors unchanged; both factory entries and strider entry correct')
+for n,v in pairs(prev) do if n~='constructor' then assert(equal(v,UnitDefs[n]),n..' changed') end end
+assert(equal(solo.fruit_ragnarok,UnitDefs.fruit_ragnarok));assert(equal(solo.constructor,UnitDefs.constructor));assert(UnitDefs.constructor.buildoptions[3]=='fruit_ragnarok');assert(UnitDefs.fruit_ragnarok.metalcost==20000);assert(UnitDefs.fruit_ragnarok.customparams.stockpilecost==9000)
+print('PASS exact prior tank definitions, stock definitions, factory entries and solo Ragnarok definition preserved')
 CMDTYPE={ICON=1,ICON_MAP=2,ICON_UNIT_OR_MAP=3}
 local commands,actions={},{}
 for _,n in ipairs({'fruit_redoubt_grounding','fruit_redoubt_overdrive','fruit_redoubt_rocket','fruit_redoubt_afterburner','fruit_cyclops_mkii_overdrive'}) do local c=dofile('mod/luarules/configs/modcommands/'..n..'.lua');assert(not commands[c.cmdID] and not actions[c.actionName]);commands[c.cmdID]=true;actions[c.actionName]=true end

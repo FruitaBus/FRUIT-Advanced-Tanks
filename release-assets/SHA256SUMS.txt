@@ -1,2 +1,2 @@
-91e8c51aeb3e69f0314a1c9b1ebc70cbdc7b1e0b70202884b1288703ac9e80d5  FRUIT-Advanced-Tanks-v0.1.0.sdz
-a53abc323d793dd9db5f7dc7eea5d1fef0fab5c0af6aeab28bcbec541fcb00c9  FRUIT-Advanced-Tanks-v0.1.0-Source.zip
+e0c754a461397c679398a9e7cdd5d3763b25aea340a326e7a95e876556eb498d  FRUIT-Advanced-Tanks-v0.2.0.sdz
+40e7aaa0bd8ab79c8ee4bab8b543dbc19bb410411f5a81dea8064e65ee161cbc  FRUIT-Advanced-Tanks-v0.2.0-Source.zip

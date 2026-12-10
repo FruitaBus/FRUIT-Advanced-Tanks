@@ -1,13 +1,32 @@
-PASS Lua 5.4 syntax for all runtime scripts
-PASS combined definitions deeply equal independently loaded originals; stock donors unchanged; both factory entries and strider entry correct
+PASS: 20 Lua files compile
+PASS: custom ground CEG once per impact, never on aerial interception.
+PASS: exactly one aerial CEG per completed interception and no damaging payload.
+PASS: first/second survive; third cancels; 0/1/2 hit impacts; three same-frame; unmatched air collision; early native removal; unrelated weapon ignored; exactly-once payload.
+[Ragnarok] projectile 100: launched; integrity 3/3
+[Ragnarok] projectile 100: interception survived; integrity 2/3
+[Ragnarok] projectile 100: interception survived; integrity 1/3
+[Ragnarok] projectile 100: integrity 0/3; intercepted, no payload
+[Ragnarok] projectile 101: launched; integrity 3/3
+[Ragnarok] projectile 101: interception survived; integrity 2/3
+[Ragnarok] projectile 101: impact; full blast applied once
+[Ragnarok] projectile 102: launched; integrity 3/3
+[Ragnarok] projectile 102: impact; full blast applied once
+[Ragnarok] projectile 103: launched; integrity 3/3
+[Ragnarok] projectile 103: integrity 0/3; intercepted, no payload
+[Ragnarok] projectile 104: launched; integrity 3/3
+[Ragnarok] projectile 104: unmatched airborne collision; no payload (test failure)
+[Ragnarok] projectile 105: launched; integrity 3/3
+[Ragnarok] projectile 105: engine removed carrier early; no payload (test failure)
+[Ragnarok] projectile 106: launched; integrity 3/3
+[Ragnarok] projectile 106: interception survived; integrity 2/3
+[Ragnarok] projectile 106: interception survived; integrity 1/3
+[Ragnarok] projectile 106: impact; full blast applied once
+PASS: ground effect definitions, child effect references and 1800-elmo shockwave target.
+PASS: release supplemental trails only for interceptors targeting Ragnarok
+PASS exact prior tank definitions, stock definitions, factory entries and solo Ragnarok definition preserved
 PASS five distinct command IDs and actions
 PASS shared Alt+B: individual types, mixed ready priority, cooldown, missing menu entry, unrelated unit, spectator and modifiers
-27 runtime files; 22 original non-metadata files byte-identical.
-Modified UI files: luaui/widgets/gui_fruit_redoubt.lua, luaui/widgets/gui_fruit_cyclops_mkii.lua.
-Added shared widget: luaui/widgets/gui_fruit_advanced_overdrive.lua.
-Merged 3 unitdefs hooks and replaced modinfo.
-No model, weapon script, ability gadget, texture or effect changes.
 
-Live combined Recoil, exact installed donor version, and multiplayer not verified.
-
-Publication packaging: exact runtime/source contents compared, both ZIP integrity checks passed. Maintainer reports successful combined-mod load; no additional live test performed here.
+PASS ZIP integrity and exact source-to-runtime byte match.
+PASS 26 prior tank files unchanged (except shared unitdefs and metadata).
+Live engine testing not performed in this turn.

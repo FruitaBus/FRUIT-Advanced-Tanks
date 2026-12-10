@@ -1,24 +1,9 @@
-F.R.U.I.T Industries - Advanced Tanks Mod v.0.1.0
+# F.R.U.I.T. Industries - Advanced Tanks Mod v0.2.0
 
-Install only FRUIT-Advanced-Tanks-v0.1.0.sdz into your Zero-K games directory.
-Use the same SDZ on Windows and macOS. Depends on Zero-K v1.14.10.3.
-Keep standalone releases as backups outside the active games folder if desired;
-do not load them as additional mutators alongside the bundle.
-Select F.R.U.I.T Industries - Advanced Tanks Mod v.0.1.0 in the game/mod list.
+Experimental public prerelease for Zero-K v1.14.10.3. Install the SDZ into the games folder and select this mod. Do not activate both packages together.
 
-Tank Foundry: Sabre, Cyclops Mk II. Strider Hub: Redoubt.
-For sandbox testing:
-/cheat
-/give fruit_sabre
-/give fruit_cyclops_mkii
-/give fruit_redoubt
+Ragnarok: custom launcher and missile models, expanded ground effects, three-hit interception logic, 12,000 HP, 20,000 metal construction, 9,000 metal and energy per missile, 300-second stockpile (30/s), 35,000 maximum in-game damage, 1,800-elmo radius. Native Antinukes restored, no free ammo/debug overrides.
 
-Alt+B: Overdrive for Redoubt or Cyclops Mk II. Mixed selections prefer a ready
-Redoubt with a visible command, then a ready Mk II. Use the native command buttons
-or separate selections to explicitly choose an Overdrive type.
-Redoubt: Alt+G grounding/retraction, Alt+R Pocket Merlin, Alt+T Afterburner.
-Sabre: automatic cannon and coaxial MG, no special ability.
+Includes Sabre v0.1.2, Cyclops Mk II v0.1.1 and Redoubt v0.3.21. Existing tank runtime files and definitions are unchanged from v0.1.2.
 
-Test the factory menu, all 3 tanks in one match, mixed selections, firing,
-movement, cooldowns, death/wreck behavior, grounding and stock units.
-Maintainer reports successful combined-mod load on macOS. Full combat and multiplayer validation pending.
+Known limitations: production stockpile and vanilla interceptor re-engagement have not been independently live-tested here; mock tests pass. Weapon tooltip may show zero damage because the payload is applied by Lua. Original wreck model and camera shake retained. No claim of multiplayer validation.
